@@ -48,6 +48,8 @@ cd MoSPI-Field-Work-Progress-Analysis-Dashboard
 
 ```bash
 pip install -r requirements.txt
+or
+py -m pip install -r requirements.txt
 ```
 
 ### 4. Run the Dashboard
@@ -56,6 +58,8 @@ To run `Paradata.py`:
 
 ```bash
 streamlit run Paradata.py
+or
+py -m streamlit run Paradata.py
 ```
 
 To run `Paradate.py`:
