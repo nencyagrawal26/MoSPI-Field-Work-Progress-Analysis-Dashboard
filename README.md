@@ -1,8 +1,5 @@
 MoSPI Field Work Progress Analysis Dashboard
-A Streamlit application for monitoring survey field-work progress and
-submission status across Regional Offices (ROs) and Sub-Regional Offices
-(SROs).
-Dashboard features
+---
 The dashboard is organised into six sections:
 ---
 Section                             Purpose
