@@ -40,7 +40,7 @@ MoSPI-Field-Work-Progress-Analysis-Dashboard/
 Replace the placeholder with your GitHub repository URL.
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/nencyagrawal26/MoSPI-Field-Work-Progress-Analysis-Dashboard
 cd MoSPI-Field-Work-Progress-Analysis-Dashboard
 ```
 
