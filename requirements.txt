@@ -1,4 +1,7 @@
+# Third-party dependencies used by Paradata.py and Paradate.py
 streamlit>=1.41,<2.0
 pandas>=2.1,<3.0
 openpyxl>=3.1,<4.0
+
+# Enables support for legacy .xls Excel uploads
 xlrd>=2.0,<3.0
